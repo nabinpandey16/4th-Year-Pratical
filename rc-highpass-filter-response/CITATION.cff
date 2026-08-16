@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Frequency Response and Cutoff Frequency of an RC High-Pass Filter"
+type: dataset
+authors:
+  - family-names: "TODO: your last name"
+    given-names: "TODO: your first name"
+    affiliation: "Tri-Chandra Multiple Campus, Tribhuvan University"
+    # email: "TODO"
+repository-code: "TODO: add GitHub URL once repository is created"
+date-released: "TODO: e.g. 2026-08-16"
+keywords:
+  - "RC circuit"
+  - "high-pass filter"
+  - "frequency response"
+  - "cutoff frequency"
+  - "undergraduate physics laboratory"
+license: "TODO: choose a license (see README > Reproducibility)"
