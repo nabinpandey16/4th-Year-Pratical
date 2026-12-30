@@ -23,7 +23,7 @@ Run all cells. The notebook resolves the CSV relative to the experiment director
 
 ## Data provenance
 
-Transcribed from the supplied report, `Lab_Report_Experiment_14_Error_Analysis.pdf`, Section 3 (pages 5–6).
+Transcribed from the original report, `Lab_Report_Experiment_14_Error_Analysis.pdf`, Section 3 (pages 5–6).
 
 - `concentration_fraction`: concentration as a fraction, e.g. 0.20 = 20%.
 - `reading`: within-concentration reading number (1–5).
@@ -38,4 +38,4 @@ The unweighted least-squares fit of the four group means is **μ = 0.238017x + 1
 
 These are in-sample empirical fit diagnostics, not independent theoretical validation. The reading-number pattern suggests possible systematic drift; instrument uncertainty, temperature and concentration-preparation uncertainty are not available.
 
-AI-assisted notebook preparation; all raw values come from the supplied experiment report.
+ChatGPT assisted with preparing the notebook. All raw values come from the original experiment report.

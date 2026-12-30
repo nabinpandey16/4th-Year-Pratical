@@ -11,7 +11,7 @@ def code(s):cells.append({"cell_type":"code","execution_count":None,"metadata":{
 md("""# Experiment 03 — Temperature dependence of resistance of a semiconductor
 **Nabin Pandey | B.Sc. Fourth Year Physics, Tri-Chandra Multiple Campus, Tribhuvan University**
 
-The purpose is to study how resistance varies with temperature and estimate an effective energy gap using the best-fit method. This notebook reanalyzes the 24 paired readings given in the supplied practical report (page 3). The recorded values are unchanged. The original report uses ohms.
+The purpose is to study how resistance varies with temperature and estimate an effective energy gap using the best-fit method. This notebook reanalyzes the 24 paired readings in the original practical report (page 3). The recorded values are unchanged. The original report uses ohms.
 
 The 93°C and 96°C readings are not available, so they are not included. The arithmetic mean of the two cycles is calculated, not separately measured.""")
 code("""from pathlib import Path
@@ -73,7 +73,7 @@ md("""### Interpretation
 ### Conclusion
 The data confirm a negative temperature coefficient and approximately activated resistance. A better experiment would record instrument precision and multiple slowly equilibrated cycles. No externally expected gap was used to calibrate this result.
 
-**Data provenance:** all observed values are from the supplied Experiment 03 PDF. This is an AI-assisted computational reanalysis prepared for Nabin Pandey, not a claim of independently collecting the readings.""")
+**Data source:** all observed values come from the Experiment 03 practical report. This notebook reanalyzes those readings, with ChatGPT assistance in coding and documentation. No new measurements were collected for this notebook.""")
 # Execute code cells in order, collecting actual stream and rich display output.
 from IPython import display as display_module
 from IPython.display import Image

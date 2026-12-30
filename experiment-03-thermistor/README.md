@@ -2,7 +2,7 @@
 
 **Nabin Pandey | B.Sc. Fourth Year Physics | Tri-Chandra Multiple Campus, Tribhuvan University**
 
-The aim is to study the temperature dependence of resistance, estimate the effective energy gap of an NTC thermistor, and perform uncertainty analysis by the best-fit method. This folder contains a computational reanalysis of the supplied practical report, with all recorded readings retained.
+The aim is to study the temperature dependence of resistance, estimate the effective energy gap of an NTC thermistor, and perform uncertainty analysis by the best-fit method. This folder contains a computational reanalysis of the original practical report, with all recorded readings retained.
 
 ## Practical report and reproducible analysis
 
@@ -45,9 +45,9 @@ Validated with Python 3.12, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0, matplotlib 
 
 ## Data provenance
 
-All observations were transcribed from the supplied Experiment 03 PDF (`DOC-20261207-WA0001.pdf`, page 3) and each calculated mean was independently checked against the source. No observation is changed or excluded. The report notes heating up to 96°C but no observed resistances were provided at 93°C and 96°C. Resistance units are preserved as reported (Ω).
+All observations were transcribed from the Experiment 03 practical report (`DOC-20261207-WA0001.pdf`, page 3) and each calculated mean was independently checked against the source. No observation is changed or excluded. The report notes heating up to 96°C but no observed resistances were provided at 93°C and 96°C. Resistance units are preserved as reported (Ω).
 
 - Input PDF SHA-256: `c3da4cee3e434c1ab210047d199d21aae81dda4e2b4de37e4907e0650611fd2b`.
 - Raw CSV SHA-256: `08b33d7541ac4ff68246c738c19cfb13b29c2fdc38e5be7856e17a2fe01e74fc`.
 
-Analysis, report and figures prepared with AI assistance. Data are attributed to the supplied practical report; no claim of original measurement by the repository owner is made without confirmation.
+I used ChatGPT to help prepare the analysis, figures and report. The observations are taken from the original practical report; this work focuses on computational reanalysis rather than collecting new measurements.

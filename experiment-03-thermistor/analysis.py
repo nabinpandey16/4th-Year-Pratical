@@ -1,6 +1,6 @@
 """Reproducible analysis of Experiment 03: NTC thermistor.
 Run from the experiment directory: python analysis.py
-Data are transcribed from the supplied practical; no fabricated or adjusted observations.
+The observations are transcribed from the original practical report without adjustment.
 """
 from pathlib import Path
 import numpy as np
@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, FancyBboxPatch, Circle
 
 ROOT = Path(__file__).resolve().parent
-KB = 8.617e-5 # eV/K, as used in the supplied practical
+KB = 8.617e-5 # eV/K, as used in the practical report
 COLORS = {"Heating": "#CB572D", "Cooling": "#2875A8", "Mean": "#148578"}
 plt.rcParams.update({"font.size": 10, "axes.spines.top": False, "axes.spines.right": False,
                      "axes.labelsize": 11, "axes.titlesize": 11, "legend.frameon": False,
